@@ -29,7 +29,7 @@
         "php-di/php-di": "^6.4",
         "phpmailer/phpmailer": "^7.1",
         "phpoffice/phpspreadsheet": "^5.5",
-        "slim/psr7": "^1.5",
+        "slim/psr7": "^1.8",
         "slim/slim": "^4.10",
         "vlucas/phpdotenv": "^5.6"
     },
